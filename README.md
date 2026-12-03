@@ -1,8 +1,3 @@
-# test-website
-Ever wonder what happens to your privacy configurations in OneTrust if your website:
-- is deleted
-- changes OT version
-- both?
+# Just Another Test Site
 
-What prevents data ingestion if such safeguard is needed?
-
+A site for testing privacy configurations in OneTrust
